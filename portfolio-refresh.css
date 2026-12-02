@@ -134,3 +134,8 @@ body.portfolio-refined{background:#f4f5f3;color:#26383f}
 .refined-hero-photo img,.refined-hero-detail img{background:transparent}
 #app.refined-work{padding-top:clamp(32px,4vw,62px)}
 @media(max-width:760px){.refined-hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:30px;padding-bottom:32px}.refined-hero h1{max-width:none;font-size:clamp(39px,10.5vw,56px);line-height:1.05;margin-bottom:16px}.refined-hero-lead{margin-bottom:18px}.refined-hero-media{gap:12px}.refined-hero .refined-eyebrow{margin-bottom:12px}}
+
+
+/* Vertical project covers keep their original aspect ratio. */
+.portfolio-category .refined-card:only-child img{max-height:none!important}
+.portfolio-category .refined-card:only-child .refined-card-media{max-width:min(100%,560px)}
