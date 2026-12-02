@@ -197,3 +197,37 @@
     }
   }
 })();
+
+/* Accessible full-image preview, without replacing existing case links. */
+(() => {
+  if (!window.HTMLDialogElement || typeof HTMLDialogElement.prototype.showModal !== 'function') return;
+  const en = document.documentElement.lang === 'en';
+  const pictures = [...document.querySelectorAll('main figure > img, main figure > a > img, main figure picture > img')]
+    .filter(img => !img.closest('a[href], .ai-story-avatar, .brand-card') && img.getAttribute('src'));
+  if (!pictures.length) return;
+  const modal = document.createElement('dialog');
+  modal.className = 'portfolio-image-dialog';
+  modal.setAttribute('aria-label', en ? 'Image preview' : 'Просмотр изображения');
+  const close = document.createElement('button');
+  close.type = 'button'; close.textContent = en ? 'Close ×' : 'Закрыть ×';
+  const full = document.createElement('img');
+  const caption = document.createElement('p');
+  modal.append(close,full,caption); document.body.append(modal);
+  let opener = null;
+  close.addEventListener('click', () => modal.close());
+  modal.addEventListener('click', event => { if (event.target === modal) modal.close(); });
+  modal.addEventListener('close', () => { full.removeAttribute('src'); opener?.focus({preventScroll:true}); });
+  for (const img of pictures) {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'portfolio-zoom-button';
+    button.textContent = en ? 'View full image ↗' : 'Увеличить изображение ↗';
+    button.addEventListener('click', () => {
+      opener = button;
+      full.alt = img.alt || '';
+      full.src = img.currentSrc || img.src;
+      caption.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent || img.alt || '';
+      modal.showModal(); close.focus();
+    });
+    img.closest('figure').append(button);
+  }
+})();
