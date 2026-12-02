@@ -656,3 +656,8 @@ img,video,iframe{max-width:100%}
   .project-card .project-image:not(.linked-helper-thumb) img{object-fit:contain}
 }
 
+
+
+/* Redesign: preserve original artwork composition, including portrait formats. */
+.project-card .project-image:not(.linked-helper-thumb),.project-card.small .project-image:not(.linked-helper-thumb){aspect-ratio:auto;height:auto;overflow:visible}
+.project-card .project-image:not(.linked-helper-thumb) img,img.project-image,.silence-layout>img,.silence-layout>figure img,.case-cover>img,img.case-cover,.case-section-media .image-pair img,.comms-story-grid img,.comms-visual-grid img,.brand-cover-photo>img,.brand-workshop img,.brand-identity-note .brand-workshop img,.brand-process-grid img{display:block;width:100%;height:auto;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;transform:none!important}
