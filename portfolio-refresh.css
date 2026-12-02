@@ -110,3 +110,14 @@ body.portfolio-refined{background:#f4f5f3;color:#26383f}
 .refined-app-intro{padding:clamp(32px,5vw,64px);background:#e2e9e3;border:1px solid #cbd5cd}
 .refined-app-intro h3{font:400 clamp(30px,4vw,54px)/1.1 var(--serif,Georgia,serif)}
 @media(max-width:760px){.refined-hero-media{width:100%;max-width:none;gap:12px}.portfolio-section-nav{gap:4px 14px}.refined-main section[id]{scroll-margin-top:85px}}
+
+/* Editorial sections: distinguish areas of expertise, not client names. */
+.refined-app-intro h2{font:400 clamp(30px,4vw,54px)/1.12 var(--serif,Georgia,serif);max-width:28ch;margin:0 0 16px}
+.refined-app-intro p:not(.refined-eyebrow){max-width:60ch;margin-bottom:16px}
+.portfolio-category .refined-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.portfolio-category .refined-card:only-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,5vw,70px);align-items:center}
+.portfolio-category .refined-card:only-child .refined-card-text{padding-top:0}
+.portfolio-category .refined-card:only-child .refined-card-media{max-width:720px}
+.portfolio-category .refined-card:only-child img{max-height:740px;width:100%;height:auto;object-fit:contain}
+.portfolio-category.refined-independent{background:#e8ede8}
+@media(max-width:760px){.portfolio-category .refined-card-grid,.portfolio-category .refined-card:only-child{grid-template-columns:minmax(0,1fr);gap:22px}.portfolio-category .refined-card:only-child img{max-height:none}}
