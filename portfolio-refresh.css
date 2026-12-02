@@ -178,3 +178,9 @@ body.portfolio-refined{background:#f4f5f3;color:#26383f}
 .opening-arrow{color:#e4c9a5}
 @media(max-width:900px){.refined-main .portfolio-opening{gap:28px;padding-top:38px}.portfolio-opening h1{font-size:clamp(40px,6.1vw,62px)}.opening-proof>a{gap:8px;padding-right:10px}.opening-proof>a+a{padding-left:12px}}
 @media(max-width:760px){.refined-main .portfolio-opening{grid-template-columns:minmax(0,1fr);gap:25px;padding:32px 24px 0}.portfolio-opening h1{font-size:clamp(43px,11vw,61px);max-width:15ch;margin-bottom:16px;text-wrap:initial}.portfolio-opening .opening-eyebrow{margin-bottom:18px}.portfolio-opening .opening-lead{font-size:16px;margin-bottom:18px}.opening-gallery{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:12px}.opening-side{gap:12px}.opening-object{width:70%}.opening-gallery span{font-size:10px}.opening-proof{grid-template-columns:1fr}.opening-proof>a,.opening-proof>a+a{border-left:0;padding:13px 0;gap:12px}.opening-proof>a+a{border-top:1px solid #73877d}.opening-proof strong{font-size:15px}.opening-proof small{font-size:12px;margin-top:3px}.opening-actions{gap:8px 18px}.refined-main .opening-primary{padding:10px 14px;font-size:12px}}
+
+
+/* Override legacy global anchor colors on the light opening button. */
+body.portfolio-refined .refined-main .portfolio-opening a.opening-primary,
+body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:visited,
+body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{color:#233b36!important;background:#e4c9a5}
