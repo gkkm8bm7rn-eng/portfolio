@@ -139,3 +139,10 @@ body.portfolio-refined{background:#f4f5f3;color:#26383f}
 /* Vertical project covers keep their original aspect ratio. */
 .portfolio-category .refined-card:only-child img{max-height:none!important}
 .portfolio-category .refined-card:only-child .refined-card-media{max-width:min(100%,560px)}
+
+
+.refined-app-feature{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center;gap:clamp(24px,5vw,64px)}
+.refined-app-image{display:block;max-width:250px;justify-self:center;text-decoration:none}
+.refined-app-image img{display:block;width:100%;height:auto;border:1px solid #cbd5cd;border-radius:12px}
+.refined-app-image span{display:block;font-size:12px;color:#52626a;margin-top:8px}
+@media(max-width:760px){.refined-app-feature{grid-template-columns:1fr;gap:24px}.refined-app-image{max-width:min(100%,240px);justify-self:start}}

@@ -711,3 +711,11 @@ main img:not(.ai-story-avatar img):not(.brand-card img){
 main img:not(.ai-story-avatar img):not(.brand-card img){max-height:none!important}
 .brand-palermo-sheet img{max-width:530px!important;width:100%;margin-inline:auto}
 .comms-deck-preview-image img{max-width:520px;width:100%;margin-inline:auto}
+
+
+/* Authentic, redacted application screen captures. */
+.automation-screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px);align-items:start;max-width:780px;margin:24px auto 0}
+.automation-screens figure{margin:0;min-width:0}
+.automation-screens img{display:block;width:100%;height:auto;border:1px solid #cbd5cd;border-radius:12px}
+.automation-screens figcaption{font-size:14px;line-height:1.55;padding:12px 0}
+@media(max-width:600px){.automation-screens{grid-template-columns:1fr;max-width:390px}}
