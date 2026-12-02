@@ -121,3 +121,16 @@ body.portfolio-refined{background:#f4f5f3;color:#26383f}
 .portfolio-category .refined-card:only-child img{max-height:740px;width:100%;height:auto;object-fit:contain}
 .portfolio-category.refined-independent{background:#e8ede8}
 @media(max-width:760px){.portfolio-category .refined-card-grid,.portfolio-category .refined-card:only-child{grid-template-columns:minmax(0,1fr);gap:22px}.portfolio-category .refined-card:only-child img{max-height:none}}
+
+
+/* Refined introductory composition after checking desktop and mobile renders. */
+.portfolio-refined .refined-main a.refined-button{color:#fff;background:#435d51;border-color:#435d51}
+.portfolio-refined .refined-main a.refined-button--outline{color:#26383f;background:transparent}
+.refined-hero{min-height:0;padding-top:clamp(36px,4.2vw,64px);padding-bottom:clamp(36px,4.2vw,64px);grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.refined-hero h1{max-width:18ch;font-size:clamp(46px,4.85vw,74px);margin-bottom:20px}
+.refined-hero .refined-eyebrow{margin-bottom:16px}
+.refined-hero-lead{line-height:1.55;margin-bottom:22px}
+.refined-hero-media{gap:clamp(12px,1.4vw,24px)}
+.refined-hero-photo img,.refined-hero-detail img{background:transparent}
+#app.refined-work{padding-top:clamp(32px,4vw,62px)}
+@media(max-width:760px){.refined-hero{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:30px;padding-bottom:32px}.refined-hero h1{max-width:none;font-size:clamp(39px,10.5vw,56px);line-height:1.05;margin-bottom:16px}.refined-hero-lead{margin-bottom:18px}.refined-hero-media{gap:12px}.refined-hero .refined-eyebrow{margin-bottom:12px}}
