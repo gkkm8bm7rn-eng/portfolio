@@ -661,3 +661,19 @@ img,video,iframe{max-width:100%}
 /* Redesign: preserve original artwork composition, including portrait formats. */
 .project-card .project-image:not(.linked-helper-thumb),.project-card.small .project-image:not(.linked-helper-thumb){aspect-ratio:auto;height:auto;overflow:visible}
 .project-card .project-image:not(.linked-helper-thumb) img,img.project-image,.silence-layout>img,.silence-layout>figure img,.case-cover>img,img.case-cover,.case-section-media .image-pair img,.comms-story-grid img,.comms-visual-grid img,.brand-cover-photo>img,.brand-workshop img,.brand-identity-note .brand-workshop img,.brand-process-grid img{display:block;width:100%;height:auto;max-height:none;min-height:0;aspect-ratio:auto;object-fit:contain;transform:none!important}
+
+/* Preserve full artwork and original document pages, including booklet photos. */
+.brand-booklet-visual>img,.brand-booklet-back-photo img,.brand-card-photo img,.comms-offer-image img{
+  display:block;width:100%;max-width:100%;height:auto;max-height:none;min-height:0;
+  aspect-ratio:auto;object-fit:contain;object-position:center;transform:none!important;filter:none;
+}
+.brand-booklet-back-photo,.comms-offer-image{aspect-ratio:auto;max-height:none;overflow:visible}
+.brand-booklet-visual{overflow:visible}
+.case-section-media figure.image-contain>img,.case-cover figure.image-contain>img{max-height:none;height:auto}
+.case-section-media figure,.case-cover figure,.comms-story-grid figure,.comms-visual-grid figure{min-width:0}
+.portfolio-zoom-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:6px 0;padding:7px 12px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-size:12px;cursor:pointer}
+.portfolio-image-dialog{max-width:min(96vw,1400px);max-height:96dvh;padding:12px;border:0;background:#f4f5f3;color:#26383f;overflow:auto}
+.portfolio-image-dialog::backdrop{background:rgba(20,25,24,.82)}
+.portfolio-image-dialog img{display:block;width:auto;max-width:100%;height:auto;max-height:80dvh;object-fit:contain;margin:auto}
+.portfolio-image-dialog button{display:block;min-height:44px;margin:0 0 8px auto;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.portfolio-image-dialog p{max-width:70ch;margin:8px auto;text-align:center;font-size:13px}
