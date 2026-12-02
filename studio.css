@@ -677,3 +677,18 @@ img,video,iframe{max-width:100%}
 .portfolio-image-dialog img{display:block;width:auto;max-width:100%;height:auto;max-height:80dvh;object-fit:contain;margin:auto}
 .portfolio-image-dialog button{display:block;min-height:44px;margin:0 0 8px auto;padding:8px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
 .portfolio-image-dialog p{max-width:70ch;margin:8px auto;text-align:center;font-size:13px}
+
+
+/* Commercial automation case — functional overview, not a mock interface. */
+.automation-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
+.automation-features{padding-block:clamp(36px,6vw,80px);border-top:1px solid #cbd5cd}
+.automation-features h2{margin:0 0 24px;font:400 clamp(36px,4.4vw,60px)/1.1 var(--serif,Georgia,serif)}
+.automation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.automation-grid article{padding:clamp(18px,3vw,30px);background:#e8ede8;border:1px solid #d5ddd5}
+.automation-grid h3{margin:0 0 9px;font:500 clamp(20px,2.4vw,28px)/1.2 var(--serif,Georgia,serif)}
+.automation-grid p{margin:0;line-height:1.6}
+.automation-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0;list-style:none;counter-reset:workflow}
+.automation-flow li{counter-increment:workflow;min-width:0;padding:16px 12px;border-top:1px solid #72887b;font-size:15px;line-height:1.5}
+.automation-flow li::before{content:counter(workflow,decimal-leading-zero);display:block;font-size:12px;color:#526a60;margin-bottom:12px}
+.automation-note{font-size:13px;line-height:1.6;color:#52626a}
+@media(max-width:760px){.automation-summary,.automation-grid{grid-template-columns:minmax(0,1fr)}.automation-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
