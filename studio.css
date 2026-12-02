@@ -692,3 +692,15 @@ img,video,iframe{max-width:100%}
 .automation-flow li::before{content:counter(workflow,decimal-leading-zero);display:block;font-size:12px;color:#526a60;margin-bottom:12px}
 .automation-note{font-size:13px;line-height:1.6;color:#52626a}
 @media(max-width:760px){.automation-summary,.automation-grid{grid-template-columns:minmax(0,1fr)}.automation-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Keep portfolio artwork natural regardless of legacy gallery selectors.
+   Small circular avatars and designed business-card mockups are intentional exceptions. */
+main img:not(.ai-story-avatar img):not(.brand-card img){
+  max-width:100%;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  object-fit:contain!important;
+}
+.brand-cover-photo:has(>img:only-child){display:block;max-width:760px;margin-inline:auto}
+.brand-cover-photo:has(>img:only-child)>img{width:100%;margin-inline:auto}
