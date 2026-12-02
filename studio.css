@@ -704,3 +704,10 @@ main img:not(.ai-story-avatar img):not(.brand-card img){
 }
 .brand-cover-photo:has(>img:only-child){display:block;max-width:760px;margin-inline:auto}
 .brand-cover-photo:has(>img:only-child)>img{width:100%;margin-inline:auto}
+
+
+/* Preserve source proportions at desktop sizes as well as mobile.
+   Limit the width of tall documents rather than compressing their height. */
+main img:not(.ai-story-avatar img):not(.brand-card img){max-height:none!important}
+.brand-palermo-sheet img{max-width:530px!important;width:100%;margin-inline:auto}
+.comms-deck-preview-image img{max-width:520px;width:100%;margin-inline:auto}
