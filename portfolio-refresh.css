@@ -333,3 +333,15 @@ main .refined-eyebrow,.portfolio-opening .opening-eyebrow,.refined-main .compact
 main .refined-section-heading>p:not(.refined-eyebrow),main .refined-section-heading>div>p:not(.refined-eyebrow),main .refined-collaboration>p:not(.refined-eyebrow),main .refined-page-intro>p:not(.refined-eyebrow){font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
 main .refined-price-row{font-size:15px;line-height:1.4;min-height:44px}
 main .refined-price-clarifier{font-size:15px;line-height:1.5}
+
+
+/* One semantic link per project card, stretched to all non-control areas.
+   The video control remains separately operable; no nested interactive links. */
+.clickable-project{position:relative;cursor:pointer}
+.clickable-project .full-card-link::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit}
+.clickable-project .full-card-link:focus-visible::before{outline:2px solid #799b85;outline-offset:3px}
+.clickable-project .clean-video-toggle,.clickable-project .clean-video-fallback{position:relative;z-index:3;cursor:pointer}
+.clickable-project .clean-video-player video{cursor:pointer}
+.refined-main .compact-project.clickable-project .compact-link{pointer-events:none}
+.refined-main .showcase-app-heading{display:block}
+@media(hover:hover){.clickable-project:hover{border-color:#799b85}.refined-main .showcase-tile:hover strong,.clickable-project:hover .compact-link{text-decoration:underline;text-underline-offset:3px}}

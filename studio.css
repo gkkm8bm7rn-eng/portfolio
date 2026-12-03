@@ -931,3 +931,23 @@ main .automation-case-hero .hero-kicker{font-size:13px;line-height:1.4}
 main .automation-flow li::before{font-size:14px;line-height:1.4}
 
 main .page-intro>p.lede:last-child{font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
+
+
+/* Automation case: optical hierarchy, clear numerals, compact sequential workflow. */
+.automation-case-hero h1{margin-bottom:0}
+main .impact-baseline-pair strong{font-family:var(--sans,Arial,sans-serif);font-weight:700;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.035em;line-height:1.12}
+main .impact-baseline-pair strong small{font-weight:600;letter-spacing:0;font-size:.48em}
+main :is(.impact-row-value,.impact-result strong){font-family:var(--sans,Arial,sans-serif);font-variant-numeric:lining-nums tabular-nums}
+main :is(.business-impact-grid,.automation-grid) article h3{font-family:var(--sans,Arial,sans-serif);font-size:clamp(20px,1.8vw,25px);font-weight:650;line-height:1.25;color:#26383f;letter-spacing:-.02em;margin:8px 0 9px;text-wrap:pretty}
+main :is(.business-impact-grid,.automation-grid) article p{font-size:var(--portfolio-body-size);line-height:1.5;margin:0;color:#52626a}
+main .business-impact-grid article{align-self:stretch}
+main .automation-flow{display:grid;grid-template-columns:minmax(0,1fr);gap:0;max-width:900px;margin:18px 0;padding:0;border-top:1px solid #bdcbc3}
+main .automation-flow li{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:baseline;gap:12px;border:0;border-bottom:1px solid #bdcbc3;padding:11px 0;margin:0;font-size:17px;line-height:1.45}
+main .automation-flow li::before{display:block;margin:0;font:600 14px/1.45 var(--sans,Arial,sans-serif);color:#526a60;letter-spacing:.03em}
+main .automation-opening-simple .automation-hook h3{margin:0}
+@media(max-width:760px){
+main :is(.business-impact-grid,.automation-grid) article h3{font-size:21px;line-height:1.25}
+main .automation-flow li{font-size:16px;grid-template-columns:30px minmax(0,1fr);gap:9px;padding:10px 0}
+main .automation-features:has(.automation-flow){padding-block:26px}
+main .automation-flow{margin:12px 0 16px}
+}
