@@ -984,3 +984,23 @@ main .impact-scenario,main .business-impact-grid article{background:var(--portfo
 main .business-impact-grid article{border-top-color:#A79D92}
 main .automation-grid article{background:var(--portfolio-linen);border-color:var(--portfolio-neutral-line)}
 main .impact-track{background:#E4E2DE}
+
+
+/* Consistent compact closing section; personal portfolio, not a furniture studio. */
+.site-footer.portfolio-footer{display:block;width:min(100%,1480px);background:var(--portfolio-linen);color:var(--portfolio-graphite);border-top:1px solid var(--portfolio-neutral-line);padding-block:clamp(28px,4vw,48px) 20px;scroll-margin-top:24px}
+.portfolio-footer .footer-contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,5vw,70px);align-items:start;padding-bottom:24px}
+.portfolio-footer .footer-intro h2{font:500 clamp(31px,3.8vw,52px)/1.12 var(--serif,Georgia,serif);letter-spacing:-.02em;margin:0 0 12px;color:var(--portfolio-graphite)}
+.portfolio-footer .footer-intro p{font-size:17px;line-height:1.5;margin:0;color:#55595B}
+.portfolio-footer .footer-links{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.portfolio-footer .footer-links a{font-size:16px;line-height:1.4;min-height:44px;color:var(--portfolio-graphite);overflow-wrap:anywhere;max-width:100%;text-decoration:underline;text-underline-offset:4px}
+.portfolio-footer .footer-links .footer-primary{background:var(--portfolio-graphite);color:var(--portfolio-milkstone);padding:10px 16px;border:1px solid var(--portfolio-graphite);border-radius:4px;text-decoration:none;font-weight:600;margin-bottom:4px}
+.portfolio-footer .footer-links .footer-primary:hover{background:#56534F;color:var(--portfolio-milkstone)}
+.portfolio-footer .footer-meta{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;border-top:1px solid #CFC8C0;padding-top:16px}
+.portfolio-footer .footer-author{display:grid;gap:4px;font-size:14px;line-height:1.4}
+.portfolio-footer .footer-author strong{font-size:15px;font-weight:600}
+.portfolio-footer .footer-author span{color:#686B6C}
+.portfolio-footer .footer-meta nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.portfolio-footer .footer-meta nav a{font-size:15px;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.portfolio-footer a:focus-visible{outline:2px solid #807165;outline-offset:3px}
+main .comms-band{background:var(--portfolio-linen)}
+@media(max-width:760px){.site-footer.portfolio-footer{padding-block:26px 18px}.portfolio-footer .footer-contact{grid-template-columns:1fr;gap:16px;padding-bottom:20px}.portfolio-footer .footer-intro h2{font-size:34px;margin-bottom:8px}.portfolio-footer .footer-intro p{font-size:16px}.portfolio-footer .footer-meta{display:grid;gap:8px;padding-top:14px}.portfolio-footer .footer-meta nav{gap:16px}.portfolio-footer .footer-links .footer-primary{min-height:44px}.portfolio-footer .footer-links{gap:0}}
