@@ -295,3 +295,35 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
 .refined-main .opening-group-nav a{min-width:0;white-space:normal;line-height:1.3;padding:6px 0;align-items:center}
 .refined-main .showcase-case-link.showcase-app-caption{font-size:16px;margin-top:5px}
 }
+
+
+/* Refined directory: readable type, compact leading and aligned navigation. */
+.portfolio-opening .opening-eyebrow{font-size:13px;line-height:1.4;letter-spacing:.075em}
+.portfolio-opening p.opening-lead{font-size:18px;line-height:1.5}
+.refined-main .opening-group-nav a{font-size:15px;line-height:1.35}
+.refined-main .showcase-app-heading strong{font-size:clamp(20px,1.65vw,24px);line-height:1.22}
+.showcase-time-row>span{font-size:15px;line-height:1.35}
+.showcase-time-note{font-size:14px;line-height:1.4}
+.refined-main .showcase-case-link.showcase-app-caption{font-size:16px;line-height:1.35}
+.refined-main .showcase-tile strong{font-size:18px;line-height:1.3}
+.refined-main .showcase-tile>span{font-size:15px;line-height:1.4}
+.refined-main .compact-project-copy h3{font-size:clamp(21px,2vw,27px);line-height:1.2}
+.refined-main .compact-project-copy p{font-size:16px;line-height:1.45}
+.refined-main .compact-project-copy .compact-project-type{font-size:13px;line-height:1.4;letter-spacing:.035em}
+.refined-main .compact-group-heading p,.refined-main .management-grid p{font-size:16px;line-height:1.5}
+.refined-main .compact-group-num,.refined-main .refined-eyebrow{font-size:14px;line-height:1.4}
+.refined-main :is(.compact-link,.portfolio-section-nav a,.refined-card-link,.refined-section-link,.refined-price-row,.refined-jump-nav a){font-size:15px;line-height:1.4;min-height:44px}
+.refined-main .refined-price-clarifier{font-size:15px;line-height:1.5}
+@media(max-width:760px){
+.portfolio-opening .opening-eyebrow{font-size:12px}
+.portfolio-opening p.opening-lead{font-size:17px;line-height:1.45}
+.refined-main .opening-group-nav a{font-size:14px;line-height:1.3;min-height:44px}
+.refined-main .showcase-app-heading strong{font-size:21px}
+.refined-main .showcase-tile strong{font-size:17px}
+.refined-main .showcase-tile>span{font-size:15px}
+.refined-main .compact-project-copy h3{font-size:21px}
+.refined-main .compact-project-copy p,.refined-main .management-grid p{font-size:16px}
+.refined-main .compact-project-copy .compact-project-type{font-size:12px}
+.refined-main .compact-link{min-height:44px!important}
+}
+@media(max-width:359px){.showcase-time-row>span{font-size:14px}.refined-main .opening-group-nav a{font-size:13px}.refined-main .showcase-tile strong{font-size:16px}}

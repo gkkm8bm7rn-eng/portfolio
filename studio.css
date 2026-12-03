@@ -878,3 +878,48 @@ main img:not(.ai-story-avatar img):not(.brand-card img){max-height:none!importan
 .impact-baseline-pair strong{font-size:clamp(29px,9vw,40px)}
 }
 @media(max-width:349px){.automation-opening-simple .real-demo-case{grid-template-columns:1fr}}
+
+
+/* Portfolio typography standard — shared by all case pages and both languages.
+   Editorial body 17/1.55, supporting copy 15/1.45; artwork is not reformatted. */
+:root{--portfolio-body-size:17px;--portfolio-body-leading:1.55;--portfolio-support-size:15px;--portfolio-support-leading:1.45}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
+main p:not(:is(.presentation-deck__kicker,.presentation-deck__head,.presentation-deck__summary,.presentation-deck__index,.hero-kicker,.eyebrow,.comms-label,.project-meta,.impact-method,.impact-kicker,.automation-recording-note,.automation-hook-note,.compact-project-type,.opening-eyebrow,.refined-eyebrow,.refined-card-type,.brand-back-eyebrow,.brand-booklet-back-caption,.ai-story-footnote,.notice,.source-note)){font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
+main :is(.case-section-copy,.case-result,.case-facts,.studio-note,.silence-copy,.comms-offer,.brand-identity-intro,.brand-identity-note,.brand-visuals-intro,.contact-section) p:not(:is(.hero-kicker,.eyebrow,.comms-label,.project-meta)){font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
+main :is(.case-section-copy,.case-result,.studio-note,.brand-identity-intro,.brand-identity-note,.brand-visuals-intro) p+p{margin-top:12px}
+.case-hero>p.lede:last-child,.brand-case-hero>p.lede:last-child,.automation-case-hero>p.lede:last-child{font-size:18px;line-height:1.5}
+main :is(h1,h2,h3){text-wrap:balance}
+main :is(.case-section-copy,.case-result,.business-impact-grid,.automation-features) h3{line-height:1.23}
+main :is(figcaption,.comms-story-grid figcaption span,.comms-visual-grid figcaption,.brand-process-grid figcaption,.brand-site-media .media-frame figcaption,.brand-booklet-back>figcaption,.brand-cover-photo>figcaption,.comms-note,.brand-palermo-sheet figcaption,.landing-case-preview figcaption){font-size:15px;line-height:1.45}
+main :is(.case-facts dt,.hero-kicker,.eyebrow,.comms-label,.project-meta,.case-jump-label,.impact-kicker,.business-impact-number,.brand-identity-note>span,.automation-flow li::before){font-size:14px;line-height:1.4;letter-spacing:.045em}
+main .case-facts dd{font-size:17px;line-height:1.5}
+main :is(.case-reference p,.case-reference small,.notice,.source-note,.ai-story-footnote,.ai-story-description,.automation-note,.impact-method,.automation-hook-note,.automation-recording-note,.impact-scenario-heading>span,.impact-result span){font-size:14px;line-height:1.5}
+main :is(.case-jump-list a,.project-actions>.project-link,.related-projects .case-all-projects,.portfolio-zoom-button,.clean-video-toggle,.clean-video-fallback,.automation-opening .clean-video-toggle){font-size:15px;line-height:1.4;min-height:44px}
+main :is(.impact-baseline-pair span,.impact-baseline span){font-size:15px;line-height:1.4}
+main .impact-row{grid-template-columns:125px minmax(0,1fr) 100px;font-size:15px;line-height:1.35}
+main .impact-row-value{font-size:17px;line-height:1.3}
+main .impact-result strong{font-size:17px}
+main .business-impact-grid p{font-size:17px;line-height:1.5}
+main .ai-message p{font-size:16px;line-height:1.5}
+main :is(.ai-message .ai-message-author,.ai-story-label .ai-stage-count,.ai-story-top span:not(.ai-story-status),.ai-proposal-lines p){font-size:14px;line-height:1.45}
+main .automation-flow li{font-size:16px;line-height:1.45}
+.site-header .brand small{font-size:13px;letter-spacing:.045em;line-height:1.35}
+.site-header .desktop-nav a,.menu-toggle,.menu-dialog-header>span,.button,.text-link{font-size:15px;line-height:1.4}
+.site-footer,.contact-details>p{font-size:15px;line-height:1.45}
+main .case-breadcrumbs{font-size:15px;line-height:1.4}
+@media(max-width:760px){
+:root{--portfolio-body-size:16px;--portfolio-body-leading:1.5}
+.case-hero>p.lede:last-child,.brand-case-hero>p.lede:last-child,.automation-case-hero>p.lede:last-child{font-size:16px;line-height:1.5}
+main .case-hero h1{line-height:1.1}
+main :is(.case-facts dd,.business-impact-grid p){font-size:16px;line-height:1.5}
+main :is(.case-breadcrumbs,.case-jump-list a,.portfolio-zoom-button,.clean-video-toggle,.automation-opening .clean-video-toggle){font-size:14px}
+main .impact-row{grid-template-columns:96px minmax(0,1fr) 72px;gap:6px;font-size:13px}
+main .impact-row-value{font-size:14px}
+main .impact-result strong{font-size:16px}
+main .impact-baseline-pair span{font-size:14px}
+main .automation-case-hero .hero-kicker{font-size:12px;line-height:1.4}
+main .automation-opening-simple :is(.automation-recording-note,.automation-hook-note){font-size:13px;line-height:1.4}
+main .automation-opening-simple .real-demo-case{gap:12px}
+}
+@media(max-width:360px){main .impact-row{grid-template-columns:88px minmax(0,1fr) 66px;gap:5px;font-size:12px}main .impact-row-value{font-size:13px}}
