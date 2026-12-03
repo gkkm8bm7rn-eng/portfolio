@@ -923,3 +923,9 @@ main .automation-opening-simple :is(.automation-recording-note,.automation-hook-
 main .automation-opening-simple .real-demo-case{gap:12px}
 }
 @media(max-width:360px){main .impact-row{grid-template-columns:88px minmax(0,1fr) 66px;gap:5px;font-size:12px}main .impact-row-value{font-size:13px}}
+
+
+/* Final computed-style audit: legacy selectors and smallest visible labels. */
+main .brand-case-hero>p.lede,main .ai-story-intro>p:last-child,main .page-intro>p.lede{font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
+main .automation-case-hero .hero-kicker{font-size:13px;line-height:1.4}
+main .automation-flow li::before{font-size:14px;line-height:1.4}

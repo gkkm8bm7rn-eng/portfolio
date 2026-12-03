@@ -327,3 +327,9 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
 .refined-main .compact-link{min-height:44px!important}
 }
 @media(max-width:359px){.showcase-time-row>span{font-size:14px}.refined-main .opening-group-nav a{font-size:13px}.refined-main .showcase-tile strong{font-size:16px}}
+
+
+main .refined-eyebrow,.portfolio-opening .opening-eyebrow,.refined-main .compact-project-copy .compact-project-type{font-size:13px;line-height:1.4}
+main .refined-section-heading>p:not(.refined-eyebrow),main .refined-section-heading>div>p:not(.refined-eyebrow),main .refined-collaboration>p:not(.refined-eyebrow),main .refined-page-intro>p:not(.refined-eyebrow){font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
+main .refined-price-row{font-size:15px;line-height:1.4;min-height:44px}
+main .refined-price-clarifier{font-size:15px;line-height:1.5}
