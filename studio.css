@@ -795,3 +795,31 @@ main img:not(.ai-story-avatar img):not(.brand-card img){max-height:none!importan
 .business-impact-grid p{margin:0;color:#52626a;line-height:1.55;font-size:14px}
 @media(max-width:760px){.impact-row{grid-template-columns:88px minmax(0,1fr) 70px;gap:6px;font-size:12px}.impact-row-value{font-size:13px}.impact-baseline{gap:6px}.impact-baseline>div{padding:10px 7px}.impact-baseline span{font-size:10px}.impact-baseline strong{font-size:clamp(21px,6vw,32px)}.business-impact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.impact-scenario{padding:13px}.impact-track{height:12px}.impact-row.digital .impact-fill::after{height:16px}}
 @media(max-width:410px){.impact-row{grid-template-columns:78px minmax(0,1fr) 61px;gap:5px;font-size:11px}.impact-row-value{font-size:12px}.impact-scenario-heading h3{font-size:20px}.business-impact-grid{grid-template-columns:1fr}}
+
+
+/* Automation case: lead with the business outcome, then the evidence. */
+.automation-opening{padding-top:clamp(22px,3vw,40px);padding-bottom:clamp(24px,3.5vw,46px)}
+.automation-opening .real-demo-case{grid-template-columns:minmax(0,1fr) minmax(0,280px);max-width:980px;gap:clamp(24px,5vw,65px);margin:16px auto 0}
+.automation-opening .real-calculation-video{max-height:490px}
+.automation-opening .clean-video-player{max-width:280px}
+.automation-hook{min-width:0}
+.automation-opening .automation-hook h3{font:400 clamp(27px,4vw,47px)/1.13 var(--serif,Georgia,serif);margin:0 0 24px;color:#26383f}
+.automation-hook-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 20px}
+.automation-hook-metrics>div{border-top:3px solid currentColor;padding-top:10px;min-width:0}
+.automation-hook-metrics strong{display:block;font:500 clamp(38px,5.4vw,76px)/1.05 var(--serif,Georgia,serif);white-space:nowrap;font-variant-numeric:tabular-nums}
+.automation-hook-metrics strong small{font-size:.4em}
+.automation-hook-metrics span{display:block;font-size:13px;font-weight:600;margin-top:8px}
+.hook-manual{color:#9e342e}
+.hook-digital{color:#18663e}
+.automation-hook-copy{font-size:clamp(16px,1.5vw,20px);line-height:1.55;max-width:44ch;margin:0 0 10px;color:#26383f}
+.automation-hook-note,.automation-recording-note{font-size:12px;line-height:1.45;color:#52626a}
+.automation-hook-note{margin:0}
+.automation-recording-note{text-align:center;margin:8px 0 0}
+@media(max-width:600px){
+.automation-opening .real-demo-case{grid-template-columns:minmax(0,1fr);gap:18px}
+.automation-opening .automation-hook h3{font-size:28px;margin-bottom:16px}
+.automation-hook-metrics{margin-bottom:14px}
+.automation-hook-metrics strong{font-size:clamp(38px,12vw,52px)}
+.automation-hook-copy{font-size:16px}
+.automation-opening .real-calculation-video{max-height:400px}
+}
