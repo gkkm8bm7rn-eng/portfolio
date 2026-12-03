@@ -220,7 +220,7 @@
   for (const img of pictures) {
     const button = document.createElement('button');
     button.type = 'button'; button.className = 'portfolio-zoom-button';
-    button.textContent = en ? 'View full image ↗' : 'Увеличить изображение ↗';
+    button.textContent = en ? 'View full image ' : 'Увеличить изображение ';
     button.addEventListener('click', () => {
       opener = button;
       full.alt = img.alt || '';
@@ -229,5 +229,28 @@
       modal.showModal(); close.focus();
     });
     img.closest('figure').append(button);
+  }
+})();
+
+
+/* Isolated portfolio demonstration. Sample prices only. */
+(() => {
+  const en=document.documentElement.lang==="en";
+  for(const demo of document.querySelectorAll("[data-calc-demo]")){
+    const price=demo.querySelector("[data-demo-price]"),qty=demo.querySelector("[data-demo-qty]"),discount=demo.querySelector("[data-demo-discount]"),total=demo.querySelector("[data-demo-total]"),button=demo.querySelector("[data-demo-play]"),bar=demo.querySelector(".calc-demo-track span");
+    const amount=()=>Math.round(Number(price.value)*Math.max(1,Math.min(99,Number(qty.value)||1))*(100-Math.max(0,Math.min(100,Number(discount.value)||0)))/100);
+    const render=()=>{total.value=new Intl.NumberFormat(en?"en-GB":"ru-RU",{maximumFractionDigits:0}).format(amount())+" ₽"};
+    let startTime=0,frame=0,running=false,elapsed=0,played=false,step=-1;
+    const setStep=n=>{const values=[["32000","1","0"],["38000","1","0"],["38000","2","0"],["38000","2","10"]][n];[price.value,qty.value,discount.value]=values;render()};
+    const tick=now=>{if(!running)return;elapsed=Math.min(15000,now-startTime);const n=Math.min(3,Math.floor(elapsed/4000));if(n!==step){setStep(n);step=n}bar.style.width=(elapsed/150)+"%";if(elapsed<15000){frame=requestAnimationFrame(tick)}else{running=false;played=true;demo.dataset.state="complete";button.textContent=en?"Replay":"Повторить"}};
+    const pause=()=>{running=false;cancelAnimationFrame(frame);demo.dataset.state="paused";button.textContent=en?"Continue":"Продолжить"};
+    const play=(resume=false)=>{if(!resume){elapsed=0;step=-1;setStep(0)}running=true;played=true;demo.dataset.state="playing";button.textContent=en?"Pause":"Пауза";startTime=performance.now()-elapsed;frame=requestAnimationFrame(tick)};
+    button.addEventListener("click",()=>running?pause():play(demo.dataset.state==="paused"));
+    for(const input of [price,qty,discount])input.addEventListener("input",()=>{cancelAnimationFrame(frame);running=false;played=true;demo.dataset.state="manual";button.textContent=en?"Replay":"Повторить";bar.style.width="0";render()});
+    render();
+    if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){
+      const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting&&!played){play();observer.disconnect()}}},{threshold:0.65});observer.observe(demo);
+    }
+    document.addEventListener("visibilitychange",()=>{if(document.hidden&&running)pause()});
   }
 })();
