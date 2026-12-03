@@ -285,3 +285,13 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
 .management-grid p{font-size:14px}
 }
 @media(max-width:349px){.showcase-time-row>strong{font-size:28px}.showcase-time-row>span{font-size:13px}}
+
+
+/* One purposeful caption link; three consistent navigation cells on phones. */
+.refined-main .showcase-case-link.showcase-app-caption{display:flex;justify-content:space-between;align-items:center;font-size:15px;margin-top:8px;line-height:1.35;min-height:44px;text-decoration:none}
+.showcase-case-link.showcase-app-caption::after{flex:none;margin-left:10px}
+@media(max-width:760px){
+.opening-group-nav{display:grid;grid-template-columns:1.04fr 1.15fr .55fr;gap:12px;align-items:stretch}
+.refined-main .opening-group-nav a{min-width:0;white-space:normal;line-height:1.3;padding:6px 0;align-items:center}
+.refined-main .showcase-case-link.showcase-app-caption{font-size:16px;margin-top:5px}
+}
