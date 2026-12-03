@@ -244,3 +244,44 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
 .real-demo-showcase .clean-video-player{align-self:center;min-width:0}
 .real-demo-showcase .clean-video-player .real-calculation-video{width:auto;max-width:100%;max-height:350px;height:auto}
 @media(max-width:760px){.real-demo-showcase .clean-video-player .real-calculation-video{max-height:242px}.real-demo-showcase .clean-video-player{gap:0}}
+
+/* Lead with time saved, not the furniture-specific terminology. */
+.showcase-time-comparison{min-width:0;display:grid;gap:13px;align-content:center;font-family:var(--sans,Arial,sans-serif)}
+.showcase-time-row{display:grid;gap:4px;min-width:0}
+.showcase-time-row>span{font-size:14px;font-weight:600;line-height:1.3}
+.showcase-time-row>strong{font-size:clamp(27px,2.4vw,40px);font-weight:650;line-height:1.08;letter-spacing:-.035em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.showcase-time-row strong small{font-size:.46em;letter-spacing:0}
+.showcase-time-row.manual{color:#9e342e}
+.showcase-time-row.digital{color:#18663e}
+.showcase-time-track{height:8px;background:#e2e5e0;position:relative;width:100%;margin-top:3px}
+.showcase-time-track i{height:100%;display:block;width:var(--bar);background:#b44943}
+.showcase-time-row.digital .showcase-time-track i{background:#258052}
+.showcase-time-note{font-size:12px;color:#52626a}
+.showcase-app-caption{margin:10px 0 2px;font-size:15px;line-height:1.4;font-weight:600;color:#28352e}
+.showcase-app-heading strong{font-size:clamp(19px,1.6vw,24px)}
+.refined-main .showcase-case-link{font-size:14px;min-height:44px}
+.showcase-tile strong{font-size:clamp(16px,1.25vw,19px)}
+.showcase-tile>span{font-size:clamp(13px,1.1vw,15px)}
+.refined-main .opening-group-nav a{font-size:14px}
+.compact-project-copy p{font-size:15px}
+.compact-project-copy .compact-project-type{font-size:12px}
+.refined-main .compact-link{font-size:14px}
+.management-grid p{font-size:15px}
+@media(min-width:761px){.real-demo-showcase{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:10px}}
+@media(max-width:760px){
+.showcase-app-real{padding:12px}
+.showcase-app-heading strong{font-size:21px}
+.real-demo-showcase{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:12px}
+.showcase-time-row>strong{font-size:34px}
+.showcase-time-row>span{font-size:14px}
+.showcase-time-note{font-size:12px}
+.showcase-app-caption{font-size:16px}
+.showcase-tile strong{font-size:16px}
+.showcase-tile>span{font-size:14px}
+.refined-main .opening-group-nav a{font-size:14px;min-height:40px}
+.compact-project-copy h3{font-size:20px}
+.compact-project-copy p{font-size:14px;line-height:1.45}
+.compact-project-copy .compact-project-type{font-size:11px}
+.management-grid p{font-size:14px}
+}
+@media(max-width:349px){.showcase-time-row>strong{font-size:28px}.showcase-time-row>span{font-size:13px}}

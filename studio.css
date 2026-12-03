@@ -855,3 +855,26 @@ main img:not(.ai-story-avatar img):not(.brand-card img){max-height:none!importan
 .automation-opening .clean-video-toggle{font-size:11px}
 }
 @media(max-width:349px){.automation-opening .real-demo-case{grid-template-columns:1fr;gap:14px}.automation-opening .real-calculation-video{max-height:300px;width:auto}.automation-hook-metrics strong{font-size:40px}}
+
+/* Automation case: simple outcome, two baseline metrics, unchanged proportional chart. */
+.automation-opening-simple .real-demo-case{align-items:center}
+.automation-opening-simple .automation-hook h3{margin:0 0 12px}
+.automation-recording{min-width:0}
+.automation-recording-note{font-size:13px;margin:2px 0 0}
+.impact-baseline.impact-baseline-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.impact-baseline-pair .baseline-manual{background:#f6eeec;border-color:#e4ceca}
+.impact-baseline-pair .baseline-digital{background:#e8f0e9;border-color:#cddfd0}
+.impact-baseline-pair .baseline-manual strong{color:#9e342e}
+.impact-baseline-pair .baseline-digital strong{color:#18663e}
+.impact-baseline-pair span{font-size:14px;line-height:1.45}
+.impact-baseline-pair strong{font-size:clamp(34px,4vw,48px)}
+@media(max-width:600px){
+.automation-opening-simple .real-demo-case{grid-template-columns:minmax(0,1fr) minmax(0,44%);align-items:center;gap:14px}
+.automation-opening-simple .automation-hook h3{font-size:clamp(25px,6.6vw,32px);line-height:1.15}
+.automation-opening-simple .automation-hook-note{font-size:12px}
+.automation-opening-simple .automation-recording-note{font-size:11px;line-height:1.45}
+.impact-baseline-pair>div{padding:14px 10px}
+.impact-baseline-pair span{font-size:13px}
+.impact-baseline-pair strong{font-size:clamp(29px,9vw,40px)}
+}
+@media(max-width:349px){.automation-opening-simple .real-demo-case{grid-template-columns:1fr}}
