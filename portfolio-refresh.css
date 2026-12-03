@@ -240,3 +240,7 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
 .showcase-app-real .real-demo-features p{font-size:11px}
 .compact-app-real img{width:auto;max-width:100%;height:auto;max-height:160px!important;object-fit:contain}
 @media(max-width:760px){.showcase-app-real{padding:10px}.real-demo-showcase{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.real-demo-showcase .real-calculation-video{max-height:270px;width:auto;margin-inline:auto}.showcase-app-real .real-demo-stat strong{font-size:38px}.showcase-app-real .real-demo-features p{font-size:11px;margin:7px 0}.showcase-app-real .real-demo-stat{margin-bottom:7px;padding-bottom:7px}}
+
+.real-demo-showcase .clean-video-player{align-self:center;min-width:0}
+.real-demo-showcase .clean-video-player .real-calculation-video{width:auto;max-width:100%;max-height:350px;height:auto}
+@media(max-width:760px){.real-demo-showcase .clean-video-player .real-calculation-video{max-height:242px}.real-demo-showcase .clean-video-player{gap:0}}

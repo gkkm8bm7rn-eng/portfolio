@@ -234,12 +234,29 @@
 
 
 
-/* Play the actual recording once when visible; respect reduced motion and manual playback. */
+
+/* Clean silent player with a single working play/pause/replay button. */
 (() => {
-  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  for(const video of document.querySelectorAll("[data-real-demo]")){
-    const observer=new IntersectionObserver(entries=>{
-      for(const entry of entries){if(entry.isIntersecting){observer.disconnect();video.muted=true;video.play().catch(()=>{});}}
-    },{threshold:0.65});observer.observe(video);
+ const en=document.documentElement.lang==="en";
+ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ for(const player of document.querySelectorAll("[data-clean-player]")){
+  const video=player.querySelector("video"),button=player.querySelector("[data-video-toggle]"),label=button.querySelector("[data-video-label]");
+  let started=false, observer;
+  const sync=()=>{
+   const state=video.ended?"replay":video.paused?"play":"pause";
+   player.dataset.videoState=state;
+   label.textContent=en?{play:"Play",pause:"Pause",replay:"Replay"}[state]:{play:"Смотреть",pause:"Пауза",replay:"Повторить"}[state];
+   button.setAttribute("aria-label",en?{play:"Play video",pause:"Pause video",replay:"Replay video"}[state]:{play:"Воспроизвести видео",pause:"Приостановить видео",replay:"Повторить видео"}[state]);
+  };
+  const play=()=>{started=true;observer?.disconnect();video.muted=true;if(video.ended)video.currentTime=0;video.play().catch(sync)};
+  button.hidden=false;
+  button.addEventListener("click",()=>video.paused||video.ended?play():video.pause());
+  video.addEventListener("click",()=>video.paused||video.ended?play():video.pause());
+  for(const event of ["play","pause","ended","loadeddata","error"])video.addEventListener(event,sync);
+  document.addEventListener("visibilitychange",()=>{if(document.hidden&&!video.paused)video.pause()});
+  sync();
+  if(!reduced&&"IntersectionObserver" in window){
+   observer=new IntersectionObserver(items=>{if(items.some(e=>e.isIntersecting)&&!started)play()},{threshold:.6});observer.observe(video);
   }
+ }
 })();
