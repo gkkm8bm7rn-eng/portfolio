@@ -403,3 +403,14 @@ body.portfolio-refined,body.portfolio-refined .refined-main{background:var(--por
 .showcase-pair .showcase-tile strong{min-height:3.9em}
 .showcase-pair .showcase-tile>span{min-height:2.8em}
 }
+
+
+/* Align the authentic portrait captures without splitting their title and subtitle. */
+.showcase-pair{grid-template-rows:auto 1fr}
+.refined-main .showcase-pair .showcase-tile{grid-template-rows:subgrid;grid-row:span 2}
+.showcase-tile-copy{display:flex;flex-direction:column;gap:6px;min-width:0}
+.refined-main .showcase-pair .showcase-tile-copy>strong{margin:0}
+.refined-main .showcase-pair .showcase-tile-copy>span{display:block;color:#686B6C;font-size:15px;line-height:1.4;margin:0}
+@media(min-width:761px){.showcase{align-items:stretch}.showcase-app-real{display:flex;flex-direction:column}.showcase-app-real .real-demo-showcase{flex:1}.showcase-app-real .showcase-app-caption{margin-top:8px}}
+@media(max-width:760px){.refined-main .showcase-pair .showcase-tile-copy>span{font-size:14px}}
+@supports not (grid-template-rows:subgrid){.showcase-pair{grid-template-rows:auto}.refined-main .showcase-pair .showcase-tile{grid-row:auto;grid-template-rows:auto 1fr}.showcase-pair .showcase-tile strong{min-height:0}.showcase-tile-copy{min-height:8em}}
