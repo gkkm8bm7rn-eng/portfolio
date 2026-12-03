@@ -205,3 +205,30 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
 .management-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.management-grid article{min-width:0;padding:16px;background:#e8ede8;border:1px solid #d5ddd5}.management-grid h3{font:500 20px/1.2 var(--serif,Georgia,serif);margin:0 0 7px}.management-grid p{margin:0;color:#52626a;font-size:13px;line-height:1.5}.anchor-alias{position:absolute;width:0;height:0;scroll-margin-top:25px}.compact-intro{padding-bottom:20px}.compact-intro .portfolio-section-nav{margin-top:20px}
 @media(max-width:1050px){.compact-project{grid-template-columns:1fr;align-items:start}.compact-project-image{max-width:280px}.management-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.refined-main .opening-v3{grid-template-columns:1fr;padding:25px 20px 28px;gap:22px}.opening-v3 h1{font-size:clamp(39px,10.8vw,58px);max-width:15ch}.opening-v3 .opening-lead{margin-bottom:0}.opening-group-nav{gap:3px 14px;margin-top:13px}.refined-main .opening-group-nav a{font-size:12px;min-height:36px}.showcase{grid-template-columns:1fr;gap:16px}.showcase-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.showcase-app{padding:12px}.showcase-app .calc-demo{padding:12px}.showcase-app-heading strong{font-size:17px}.showcase-app-heading span{font-size:12px}.showcase-tile strong{font-size:13px}.showcase-tile>span{font-size:11px}.compact-group{padding-block:26px}.compact-group-heading{margin-bottom:14px}.compact-grid{grid-template-columns:1fr;gap:9px}.compact-project{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:12px;padding:10px}.compact-project-image{max-width:100%}.compact-project-copy h3{font-size:19px}.compact-project-copy p{font-size:12px;margin:4px 0}.compact-project-copy .compact-project-type{font-size:9px}.compact-link{min-height:36px!important}.management-grid{gap:8px}.management-grid article{padding:12px}.management-grid h3{font-size:18px}.management-grid p{font-size:12px}.compact-app-symbol{padding:8px;min-height:90px}}
+
+
+/* Keep all three featured digital capabilities discoverable early on mobile. */
+.showcase-pair .showcase-tile{display:grid;gap:4px}
+.showcase-pair .showcase-tile strong{margin:0}
+.showcase-pair .showcase-tile>span{margin:0 0 3px}
+@media(max-width:760px){
+  .refined-main .opening-v3{gap:16px;padding-top:22px}
+  .opening-v3 .opening-eyebrow{margin-bottom:13px}
+  .opening-v3 h1{margin-bottom:12px}
+  .opening-group-nav{margin-top:9px}
+  .showcase-app{padding:9px}
+  .showcase-app .calc-demo{padding:9px}
+  .showcase-app .calc-demo-fields{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:end;gap:6px}
+  .showcase-app .calc-demo-two{gap:6px}
+  .showcase-app .calc-demo-fields label{font-size:10px;gap:4px}
+  .showcase-app .calc-demo select,.showcase-app .calc-demo input{padding:7px 5px}
+  .showcase-app .calc-demo-label{margin:3px 0 8px}
+  .showcase-app .calc-demo-total{margin-top:8px;padding:8px 9px}
+  .showcase-app .calc-demo-track{margin-top:7px}
+  .showcase-app .calc-demo-head strong{font-size:14px}
+  .showcase-app .calc-demo-play{min-height:32px}
+  .showcase-app-heading span{margin-top:2px}
+  .showcase-app .showcase-case-link{min-height:30px}
+  .showcase{gap:12px}
+}
+@media(max-width:359px){.showcase-app .calc-demo-fields{grid-template-columns:1fr}}
