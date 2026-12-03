@@ -733,3 +733,19 @@ main img:not(.ai-story-avatar img):not(.brand-card img){max-height:none!importan
 .calc-demo-track{height:3px;border-radius:2px;background:#e8dfe2;margin-top:10px;overflow:hidden}.calc-demo-track span{display:block;width:0;height:100%;background:#7c2d4d}
 .calc-demo-detail{max-width:520px;margin:24px auto 0}.calc-demo-detail .calc-demo{padding:24px}.calc-demo-detail .calc-demo-head strong{font-size:22px}.calc-demo-detail .calc-demo-total output{font-size:26px}.calc-demo :focus-visible{outline:2px solid #7c2d4d;outline-offset:3px}
 @media(max-width:420px){.calc-demo-detail .calc-demo{padding:16px}}
+
+/* Actual screen recording. Keep the entire captured interface visible. */
+.real-calculation-video{display:block;width:auto;max-width:100%;height:auto;max-height:420px;object-fit:contain;background:#f8f6f5;border:1px solid #d5cdcf;border-radius:6px;aspect-ratio:480/998}
+.real-demo-features{min-width:0;color:#45383e}
+.real-demo-stat{padding-bottom:10px;border-bottom:1px solid #d5cdcf;margin-bottom:10px}
+.real-demo-stat strong,.real-demo-stat span,.real-demo-stat small{display:block}
+.real-demo-stat strong{font:500 clamp(32px,5vw,58px)/1 var(--serif,Georgia,serif);color:#631b36}
+.real-demo-stat span{font-size:13px;font-weight:600;line-height:1.35;margin-top:3px}
+.real-demo-stat small{font-size:11px;line-height:1.4;margin-top:4px;color:#62545a}
+.real-demo-features p{font-size:12px;line-height:1.45;margin:9px 0}
+.real-demo-case{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,5vw,64px);max-width:980px;margin:20px auto;align-items:center}
+.real-demo-case .real-calculation-video{max-height:680px;margin-inline:auto}
+.real-demo-case h3{font:400 clamp(25px,3vw,42px)/1.15 var(--serif,Georgia,serif);margin-bottom:20px}
+.real-demo-case .real-demo-features p{font-size:15px}
+.real-demo-case .real-demo-stat span{font-size:18px}
+@media(max-width:600px){.real-demo-case{grid-template-columns:1fr;gap:18px}.real-demo-case .real-calculation-video{max-height:570px}}

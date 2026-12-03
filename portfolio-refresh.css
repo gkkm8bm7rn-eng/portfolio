@@ -232,3 +232,11 @@ body.portfolio-refined .refined-main .portfolio-opening a.opening-primary:hover{
   .showcase{gap:12px}
 }
 @media(max-width:359px){.showcase-app .calc-demo-fields{grid-template-columns:1fr}}
+
+.showcase-app-real{padding:12px}
+.real-demo-showcase{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:10px}
+.real-demo-showcase .real-calculation-video{max-height:350px;width:100%;height:auto}
+.showcase-app-real .real-demo-stat strong{font-size:44px}
+.showcase-app-real .real-demo-features p{font-size:11px}
+.compact-app-real img{width:auto;max-width:100%;height:auto;max-height:160px!important;object-fit:contain}
+@media(max-width:760px){.showcase-app-real{padding:10px}.real-demo-showcase{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.real-demo-showcase .real-calculation-video{max-height:270px;width:auto;margin-inline:auto}.showcase-app-real .real-demo-stat strong{font-size:38px}.showcase-app-real .real-demo-features p{font-size:11px;margin:7px 0}.showcase-app-real .real-demo-stat{margin-bottom:7px;padding-bottom:7px}}
