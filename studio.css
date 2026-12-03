@@ -951,3 +951,22 @@ main .automation-flow li{font-size:16px;grid-template-columns:30px minmax(0,1fr)
 main .automation-features:has(.automation-flow){padding-block:26px}
 main .automation-flow{margin:12px 0 16px}
 }
+
+
+/* Enlarged silent video. Keep the same video element and its playback position. */
+.portfolio-video-dialog{position:fixed;inset:0;margin:0;width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;box-sizing:border-box;border:0;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:#f4f5f3;color:#26383f;color-scheme:light;overflow:auto;overscroll-behavior:contain}
+.portfolio-video-dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.portfolio-video-dialog::backdrop{background:#f4f5f3}
+.portfolio-video-close{display:block;flex:none;align-self:flex-end;min-height:44px;padding:8px 14px;border:1px solid #aebcb3;border-radius:4px;background:transparent;color:#26383f;font:600 16px/1.35 var(--sans,Arial,sans-serif);cursor:pointer;margin:0}
+.portfolio-video-close:focus-visible,.clean-video-player video:focus-visible{outline:2px solid #395b4d;outline-offset:3px}
+.portfolio-video-dialog .clean-video-player{flex:1 1 auto;min-height:0;max-width:100%;gap:8px}
+.portfolio-video-dialog .real-calculation-video{width:auto;height:auto;max-width:100%;max-height:calc(100vh - 132px);max-height:calc(100dvh - 132px - env(safe-area-inset-top) - env(safe-area-inset-bottom));object-fit:contain;cursor:zoom-out}
+.portfolio-video-dialog .clean-video-toggle{flex:none;font-size:16px;min-height:44px}
+.clean-video-player video[aria-expanded="false"]{cursor:zoom-in}
+.video-player-placeholder{min-width:0;max-width:100%;justify-self:center}
+html:has(.portfolio-video-dialog[open]){overflow:hidden}
+/* All comparison numbers use clear lining numerals rather than old-style serif figures. */
+main .impact-scenario-heading h3{font-family:var(--sans,Arial,sans-serif);font-weight:650;font-size:clamp(20px,2.1vw,25px);line-height:1.28;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+main :is(.impact-baseline,.impact-chart,.impact-method,.business-impact-number,.automation-flow){font-variant-numeric:lining-nums tabular-nums}
+main .impact-scenario-heading>span,main .impact-result span{font-family:var(--sans,Arial,sans-serif)}
+@media(max-width:760px){main .impact-scenario-heading h3{font-size:20px;line-height:1.3}}

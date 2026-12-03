@@ -345,3 +345,7 @@ main .refined-price-clarifier{font-size:15px;line-height:1.5}
 .refined-main .compact-project.clickable-project .compact-link{pointer-events:none}
 .refined-main .showcase-app-heading{display:block}
 @media(hover:hover){.clickable-project:hover{border-color:#799b85}.refined-main .showcase-tile:hover strong,.clickable-project:hover .compact-link{text-decoration:underline;text-underline-offset:3px}}
+
+
+/* The actual video opens its own viewer; all other parts of the card lead to the case. */
+.clickable-project .clean-video-player video[aria-haspopup="dialog"]{position:relative;z-index:3;cursor:zoom-in}

@@ -235,13 +235,14 @@
 
 
 
-/* Clean silent player with a single working play/pause/replay button. */
+/* Silent video: tap the picture to expand; one separate play/pause control. */
 (() => {
  const en=document.documentElement.lang==="en";
  const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const supported=typeof HTMLDialogElement!=="undefined"&&typeof HTMLDialogElement.prototype.showModal==="function";
  for(const player of document.querySelectorAll("[data-clean-player]")){
   const video=player.querySelector("video"),button=player.querySelector("[data-video-toggle]"),label=button.querySelector("[data-video-label]");
-  let started=false, observer;
+  let started=false, observer,placeholder=null,modal=null,closeButton=null;
   const sync=()=>{
    const state=video.ended?"replay":video.paused?"play":"pause";
    player.dataset.videoState=state;
@@ -249,9 +250,45 @@
    button.setAttribute("aria-label",en?{play:"Play video",pause:"Pause video",replay:"Replay video"}[state]:{play:"Воспроизвести видео",pause:"Приостановить видео",replay:"Повторить видео"}[state]);
   };
   const play=()=>{started=true;observer?.disconnect();video.muted=true;if(video.ended)video.currentTime=0;video.play().catch(sync)};
+  const updateExpandLabel=(expanded)=>{
+   video.setAttribute("aria-label",expanded?(en?"Close enlarged video":"Свернуть видео"):(en?"Expand video recording":"Увеличить запись видео"));
+   video.setAttribute("aria-expanded",String(expanded));
+  };
+  const restore=()=>{
+   if(!placeholder)return;
+   const resume=!video.paused&&!video.ended;
+   placeholder.replaceWith(player);placeholder=null;
+   updateExpandLabel(false);
+   if(resume&&video.paused)play();else sync();
+   video.focus({preventScroll:true});
+  };
+  if(supported){
+   modal=document.createElement("dialog");modal.className="portfolio-video-dialog";
+   modal.setAttribute("aria-label",en?"Enlarged video recording":"Увеличенная запись интерфейса");
+   closeButton=document.createElement("button");closeButton.type="button";closeButton.className="portfolio-video-close";closeButton.textContent=en?"Close":"Закрыть";
+   modal.append(closeButton);document.body.append(modal);
+   closeButton.addEventListener("click",()=>modal.close());
+   modal.addEventListener("close",restore);
+   modal.addEventListener("click",e=>{if(e.target===modal)modal.close()});
+   video.tabIndex=0;video.setAttribute("role","button");video.setAttribute("aria-haspopup","dialog");updateExpandLabel(false);
+  }
+  const toggleExpand=()=>{
+   if(!modal){video.paused||video.ended?play():video.pause();return}
+   if(modal.open){modal.close();return}
+   const bounds=player.getBoundingClientRect();
+   placeholder=document.createElement("div");placeholder.className="video-player-placeholder";
+   placeholder.style.width=bounds.width+"px";placeholder.style.height=bounds.height+"px";
+   placeholder.setAttribute("aria-hidden","true");player.before(placeholder);
+   started=true;observer?.disconnect();
+   modal.append(player);
+   try{modal.showModal()}catch(e){restore();return}
+   updateExpandLabel(true);
+   play();closeButton.focus({preventScroll:true});
+  };
   button.hidden=false;
   button.addEventListener("click",()=>video.paused||video.ended?play():video.pause());
-  video.addEventListener("click",()=>video.paused||video.ended?play():video.pause());
+  video.addEventListener("click",e=>{e.stopPropagation();toggleExpand()});
+  video.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();e.stopPropagation();toggleExpand()}});
   for(const event of ["play","pause","ended","loadeddata","error"])video.addEventListener(event,sync);
   document.addEventListener("visibilitychange",()=>{if(document.hidden&&!video.paused)video.pause()});
   sync();
