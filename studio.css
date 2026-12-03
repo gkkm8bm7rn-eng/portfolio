@@ -929,3 +929,5 @@ main .automation-opening-simple .real-demo-case{gap:12px}
 main .brand-case-hero>p.lede,main .ai-story-intro>p:last-child,main .page-intro>p.lede{font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
 main .automation-case-hero .hero-kicker{font-size:13px;line-height:1.4}
 main .automation-flow li::before{font-size:14px;line-height:1.4}
+
+main .page-intro>p.lede:last-child{font-size:var(--portfolio-body-size);line-height:var(--portfolio-body-leading)}
