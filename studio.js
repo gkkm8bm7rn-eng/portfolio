@@ -297,3 +297,15 @@
   }
  }
 })();
+
+// Load Web Analytics independently on the GitHub Pages portfolio only.
+(() => {
+  if (location.hostname !== 'gkkm8bm7rn-eng.github.io' ||
+      !location.pathname.startsWith('/portfolio/') ||
+      document.querySelector('script[data-cf-beacon]')) return;
+  const beacon = document.createElement('script');
+  beacon.async = true;
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: '59ed2c9fa549420491736b3635615cef' }));
+  document.head.appendChild(beacon);
+})();
